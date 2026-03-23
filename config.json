@@ -1,0 +1,18 @@
+{
+  "access_token": "${INFOFLOW_ACCESS_TOKEN}",
+  "encoding_aes_key": "${INFOFLOW_ENCODING_AES_KEY}",
+  "app_key": "${INFOFLOW_APP_KEY}",
+  "app_secret": "${INFOFLOW_APP_SECRET}",
+  "server_port": "5000",
+  "openclaw_path": "/usr/bin/openclaw",
+  "openclaw_mode": "gateway",
+  "gateway_url": "http://127.0.0.1:8081",
+  "gateway_token": "123456",
+  "api_timeout": 500,
+  "session_id": "main",
+  "agents_dir": "/home/gem/.openclaw/agents",
+  "model_name":"GLM-4.7",
+  "dashboard_url": "https://openclaw-8080-$hostname.n.baidu-int.com",
+  "user_whitelist": [
+  ]
+}
